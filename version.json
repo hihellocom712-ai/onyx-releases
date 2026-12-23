@@ -1,5 +1,5 @@
 {
-  "version": "2.6.0",
+  "version": "2.7.0",
   "url": "https://github.com/hihellocom712-ai/onyx-releases/releases/latest/download/Onyx.exe",
-  "notes": "Onyx 2.6.0 — оптимизатор ПК, FPS-предпросмотр, сеть, ключи подписки и автообновление."
+  "notes": "Onyx 2.7.0 — Анти-Bufferbloat, DSCP 46, DNS-бенчмарк + Яндекс DNS, подбор MTU, Wi-Fi диагностика, Server Picker, Mini-Traceroute, Game Watcher, GPU AMD/NVIDIA и USB MSI."
 }
