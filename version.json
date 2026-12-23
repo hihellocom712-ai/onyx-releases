@@ -1,5 +1,5 @@
 {
-  "version": "2.9.1",
+  "version": "3.0.0",
   "url": "https://github.com/hihellocom712-ai/onyx-releases/releases/latest/download/Onyx.exe",
-  "notes": "Onyx 2.9.1 — диагностика просадок и конфликтов твиков, лог применения/отката и быстрый откат проблемных настроек."
+  "notes": "Onyx 3.0.0 — тарифы BASIC / PRO / PREMIUM, 7 языков (RU/EN/UK/DE/ES/PT/TR), чистый PE манифест и обновление без .cmd/Base64 для снижения ложных детектов AV."
 }
