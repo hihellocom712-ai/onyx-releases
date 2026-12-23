@@ -1,5 +1,5 @@
 {
-  "version": "2.7.0",
+  "version": "2.8.0",
   "url": "https://github.com/hihellocom712-ai/onyx-releases/releases/latest/download/Onyx.exe",
-  "notes": "Onyx 2.7.0 — Анти-Bufferbloat, DSCP 46, DNS-бенчмарк + Яндекс DNS, подбор MTU, Wi-Fi диагностика, Server Picker, Mini-Traceroute, Game Watcher, GPU AMD/NVIDIA и USB MSI."
+  "notes": "Onyx 2.8.0 — 67+ твиков: Extreme CPU/Kernel (HPET off, C-States, csrss, svchost, DPC), Extreme Network (RSC/Teredo/Winsock/IPv6/NIC), девайсы (NVMe MSI, HID Selective Suspend, Linear Mouse, Audio MMCSS)."
 }
